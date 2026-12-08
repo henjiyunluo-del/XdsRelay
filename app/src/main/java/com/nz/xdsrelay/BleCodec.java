@@ -14,7 +14,7 @@ public final class BleCodec {
 
     private BleCodec() {}
 
-    /** 是否把左/右腿瓦数换算成 0.5% 分辨率的踩踏平衡一起广播 */
+    /** 是否把左/右腿瓦数换算成 0.5% 分辨率的踩踏平衡一起广播（保留开启） */
     public static final boolean INCLUDE_PEDAL_BALANCE = true;
 
     // ==================== Cycling Power Measurement ====================
@@ -72,7 +72,7 @@ public final class BleCodec {
         return p;
     }
 
-    /** Sensor Location (0x2A5B)：5 = 左曲柄 */
+    /** Sensor Location (0x2A5D)：5 = 左曲柄 */
     public static byte[] sensorLocation() {
         return new byte[]{(byte) 5};
     }
