@@ -11,7 +11,7 @@ import java.util.UUID;
  *   控制特征    0x2A55  (write，用于下发启动命令 02 16 AA 10)
  *
  * 转发出去的目标格式（Bluetooth SIG 标准）:
- *   骑行功率服务   0x1818 / 骑行功率测量 0x2A63 / 骑行功率特性 0x2A65 / 传感器位置 0x2A5B
+ *   骑行功率服务   0x1818 / 骑行功率测量 0x2A63 / 骑行功率特性 0x2A65 / 传感器位置 0x2A5D
  *   定位与导航服务 0x1819 / 位置与速度   0x2A67 / LN 特性     0x2A6A
  *   电池服务       0x180F / 电池电量     0x2A19
  */
@@ -39,7 +39,7 @@ public final class BleUuids {
     public static final UUID    CPS_SERVICE          = uuid16(0x1818);
     public static final UUID    CPS_MEASUREMENT      = uuid16(0x2A63);
     public static final UUID    CPS_FEATURE          = uuid16(0x2A65);
-    public static final UUID    CPS_SENSOR_LOCATION  = uuid16(0x2A5B);
+    public static final UUID    CPS_SENSOR_LOCATION  = uuid16(0x2A5D); // 已修正：0x2A5B -> 0x2A5D
 
     // ---- 标准定位与导航服务 (转发目标) ----
     public static final int     LNS_SERVICE_SHORT    = 0x1819;
